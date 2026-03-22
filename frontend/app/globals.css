@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f8ff;
+  --foreground: #1a1a1a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-montserrat);
+  --font-mono: var(--font-montserrat);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: #1a1a1a;
+    --foreground: #f8f8ff;
+  }
+}
+
+* {
+  user-select: none;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+}
+
+.scrollable {
+  overflow: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollable::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.space-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rounded {
+  border-radius: 100px;
+}
+
+.dynamicProfile {
+  background-image: url("/images/favicon.ico");
+  background-size: cover;
+  background-position: center center;
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.15),
+    0 -2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.button-glass {
+  color: var(--color-foreground);
+  font-size: 16px;
+  font-weight: 500;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow:
+    inset 0px 0px 6px rgba(255, 255, 255, 0.2),
+    inset -0px -0px 6px rgba(0, 0, 0, 0.2),
+    0 4px 6px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  transform: translateY(-2px);
+  z-index: 999 !important;
+}
+
+.button-glass-dark {
+  color: var(--color-background);
+  font-size: 16px;
+  font-weight: 500;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow:
+    inset 0px 0px 6px rgba(255, 255, 255, 0.2),
+    inset -0px -0px 6px rgba(0, 0, 0, 0.2),
+    0 4px 6px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  transform: translateY(-2px);
+  z-index: 999 !important;
+}
+
+.button-glass:hover,
+.button-glass-dark:hover {
+  box-shadow:
+    inset 0px 0px 6px rgba(255, 255, 255, 0.2),
+    inset -0px -0px 6px rgba(0, 0, 0, 0.2),
+    0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.button-glass:active,
+.button-glass-dark:active {
+  transform: translateY(0px);
+  box-shadow:
+    inset 1px 1px 4px rgba(255, 255, 255, 0.2),
+    inset -1px -1px 4px rgba(0, 0, 0, 0.2),
+    0 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+.glass-effect {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px);
+}
+
+.hidden {
+  display: none;
+}
+
+.bg-whitesmoke {
+  background-color: #f8f8ff;
+}
